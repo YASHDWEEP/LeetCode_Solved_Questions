@@ -1,31 +1,34 @@
 class Solution {
-    public int sum(int[] nums , int n ){
-        int sum = 0 ; 
-        for (int i : nums){
-            sum += Math.ceil((double)i/n); 
-        }
-        return sum ; 
-    }
+
     public int smallestDivisor(int[] nums, int threshold) {
-        int low = 1; 
-        int high = Integer.MIN_VALUE; 
-        for (int n : nums){
-           
-            if (n > high){
-                high = n ; 
+
+        int low = 1;
+        int high = 0;
+
+        for (int num : nums) {
+            high = Math.max(high, num);
+        }
+
+        int ans = high;
+
+        while (low <= high) {
+
+            int mid = low + (high - low) / 2;
+
+            long sum = 0;
+
+            for (int num : nums) {
+                sum += (num + (long) mid - 1) / mid;
+            }
+
+            if (sum <= threshold) {
+                ans = mid;
+                high = mid - 1;
+            } else {
+                low = mid + 1;
             }
         }
-        int ans = -1 ; 
-        while (low <= high){
-            int mid = low + (high - low) / 2 ; 
-            int sum = sum (nums, mid);
-            if (sum <= threshold){
-                ans = mid ; 
-                high = mid - 1; 
-            }else {
-                low = mid +1 ; 
-            }
-        } 
-        return ans ; 
+
+        return ans;
     }
 }

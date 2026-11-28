@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0204-count-primes) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -669,4 +671,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3934-smallest-unique-subarray) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

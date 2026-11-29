@@ -1,70 +1,72 @@
+class DSU {
 
-class Solution {
-    int[] parent;
-    int[] rank;
+    int[] roots;
+    int[] ranks;
+    BitSet[] restrictions;
+    BitSet[] elements;
 
-    public int find(int x) {
-        if (parent[x] != x) {
-            parent[x] = find(parent[x]);
-        }
-        return parent[x];
-    }
-
-    public void union(int x, int y) {
-        int px = find(x);
-        int py = find(y);
-
-        if (px == py) return;
-
-        if (rank[px] < rank[py]) {
-            parent[px] = py;
-        } else if (rank[px] > rank[py]) {
-            parent[py] = px;
-        } else {
-            parent[py] = px;
-            rank[px]++;
-        }
-    }
-
-    public boolean[] friendRequests(int n, int[][] restrictions,
-                                    int[][] requests) {
-
-        parent = new int[n];
-        rank = new int[n];
+    public DSU(int n, int[][] res) {
+        roots = new int[n];
+        ranks = new int[n];
+        restrictions = new BitSet[n];
+        elements = new BitSet[n];
 
         for (int i = 0; i < n; i++) {
-            parent[i] = i;
+            roots[i] = i;
+            ranks[i] = 1;
+            elements[i] = new BitSet(n);
+            elements[i].set(i);
+            restrictions[i] = new BitSet(n);
         }
 
-        boolean[] ans = new boolean[requests.length];
+        for (int i = 0; i < res.length; i++) {
+            int ii = res[i][0], j = res[i][1];
 
+            restrictions[ii].set(j);
+            restrictions[j].set(ii);
+        } 
+    }
+
+
+    public int find(int i) {
+        if (this.roots[i] != i) {
+            this.roots[i] = this.find(this.roots[i]);
+        }
+        return this.roots[i];
+    }
+
+    public boolean join(int i, int j) {
+
+        int ri = find(i), rj = find(j);
+
+        if (ri == rj) return true;
+        if (this.restrictions[ri].intersects(this.elements[rj])) return false;
+        if (this.restrictions[rj].intersects(this.elements[ri])) return false;
+
+        if (this.ranks[ri] < this.ranks[rj]) {
+            int temp = ri;
+            ri = rj;
+            rj = temp;
+        }
+
+        this.roots[rj] = ri;
+        this.ranks[ri] += this.ranks[rj];
+        this.restrictions[ri].or(this.restrictions[rj]);
+        this.elements[ri].or(this.elements[rj]);
+
+        return true;
+    }
+
+}
+
+class Solution {
+    public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
+        boolean[] res = new boolean[requests.length];
+        DSU dsu = new DSU(n, restrictions);
         for (int i = 0; i < requests.length; i++) {
-            int u = find(requests[i][0]);
-            int v = find(requests[i][1]);
-
-            if (u == v) {
-                ans[i] = true;
-                continue;
-            }
-
-            boolean valid = true;
-
-            for (int[] r : restrictions) {
-                int a = find(r[0]);
-                int b = find(r[1]);
-
-                if ((u == a && v == b) || (u == b && v == a)) {
-                    valid = false;
-                    break;
-                }
-            }
-
-            if (valid) {
-                union(u, v);
-                ans[i] = true;
-            }
+            res[i] = dsu.join(requests[i][0], requests[i][1]);
         }
 
-        return ans;
+        return res;
     }
 }

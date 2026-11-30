@@ -1,30 +1,19 @@
 
 class Solution {
     public int findKthPositive(int[] arr, int k) {
-
-        int count = 0;
-        int num = 1;
-
-        while (true) {
-
-            boolean found = false;
-
-            for (int i = 0; i < arr.length; i++) {
-                if (arr[i] == num) {
-                    found = true;
-                    break;
-                }
+        int low = 0 ; 
+        int high = arr.length -1 ; 
+        int missing = 0  ; 
+        while (low <= high ){
+            int mid = low  + (high - low )/2 ; 
+            missing = arr[mid] - mid -1 ; 
+            if (missing <k ){
+                low = mid +1 ; 
+            }else {
+                high = mid -1 ; 
             }
-
-            if (!found) {
-                count++;
-            }
-
-            if (count == k) {
-                return num;
-            }
-
-            num++;
         }
+
+        return low + k ; 
     }
 }

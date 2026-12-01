@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0223-rectangle-area) |
+| [0264-ugly-number-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0509-fibonacci-number) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0264-ugly-number-ii) |
 | [0410-split-array-largest-sum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0650-2-keys-keyboard) |
@@ -580,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0347-top-k-frequent-elements) |
 | [1882-process-tasks-using-servers](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/2333-minimum-sum-of-squared-difference) |

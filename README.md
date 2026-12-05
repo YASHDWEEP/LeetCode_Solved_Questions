@@ -722,4 +722,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1357-apply-discount-every-n-orders) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->

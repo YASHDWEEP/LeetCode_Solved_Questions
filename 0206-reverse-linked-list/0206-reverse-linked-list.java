@@ -10,17 +10,14 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        Stack<Integer> stack = new Stack<>();
-        ListNode curr = head;
-        while (curr != null) {
-            stack.push(curr.val);
-            curr = curr.next;
+        ListNode current=head;
+        ListNode prev=null;
+        while(current!=null){
+            ListNode next=current.next;
+            current.next=prev;
+            prev=current;
+            current=next;
         }
-        curr = head;
-        while (curr != null) {
-            curr.val = stack.pop();
-            curr = curr.next;
-        }
-        return head;
+        return prev;
     }
 }

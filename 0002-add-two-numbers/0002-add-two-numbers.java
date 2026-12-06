@@ -10,35 +10,26 @@
  */
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
-        ListNode dummy = new ListNode(-1);
-        ListNode curr = dummy;
-        ListNode temp1 = l1;
-        ListNode temp2 = l2;
-        int carry = 0;
-        while (temp1 != null || temp2 != null) {
-            int sum = 0;
-            if (temp1 != null) {
-                sum += temp1.val;
+        ListNode dummy = new ListNode(0);
+        ListNode current = dummy ; 
+        int carry = 0 ;
+        while ( l1 != null || l2 !=null || carry !=0 ){
+            int sum = carry ;
+            
+            if(l1 !=null){
+                sum+=l1.val;
+                l1=l1.next;
             }
-            if (temp2 != null) {
-                sum += temp2.val;
+            if(l2 !=null){
+                sum+=l2.val;
+                l2=l2.next;
             }
-            sum += carry;
-            ListNode newnode = new ListNode(sum % 10);
-            curr.next = newnode;
-            curr = newnode;
-            carry = sum / 10;
-            if (temp1 != null) {
-                temp1 = temp1.next;
-            }
-            if (temp2 != null) {
-                temp2 = temp2.next;
-            }
-        }
-        if (carry != 0 ){
-            ListNode node = new ListNode(carry); 
-            curr.next = node ; 
-        }
-        return dummy.next;
+            carry=sum/10;
+            int digit = sum % 10 ;
+
+            current.next= new ListNode(digit);
+            current=current.next;
     }
+    return dummy.next ;
+}
 }

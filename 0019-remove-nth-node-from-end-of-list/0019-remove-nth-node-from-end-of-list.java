@@ -10,27 +10,23 @@
  */
 class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
-
         ListNode dummy = new ListNode(0);
+        if (head == null || head.next == null) {
+            return null;
+        }
         dummy.next = head;
-
         ListNode fast = dummy;
         ListNode slow = dummy;
-
-        // Move fast pointer n + 1 steps
-        for (int i = 0; i <= n; i++) {
+        int index = 0;
+        while (index <= n) {
             fast = fast.next;
+            index++;
         }
-
-        // Move both pointers together
         while (fast != null) {
             fast = fast.next;
             slow = slow.next;
         }
-
-        // Delete the required node
         slow.next = slow.next.next;
-
-        return dummy.next;
+        return dummy.next ;
     }
 }

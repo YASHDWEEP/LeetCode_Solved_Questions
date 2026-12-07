@@ -8,38 +8,54 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
+// /
 
+    //     public ListNode reverseLinkList(ListNode head){
+    //         if (head == null || head.next == null){
+    //             return head ; 
+    //         }
+    //         ListNode newHead = reverseLinkList(head.next) ; 
+    //         ListNode front = head.next ; 
+    //         front.next = head ; 
+    //         head.next = null ; 
+    //         return newHead ; 
+    //     }
+    //     public boolean isPalindrome(ListNode head) {
+    //         ListNode slow = head;
+    //         ListNode fast = head;
+    //         while (fast.next != null && fast.next.next != null) {
+    //             slow = slow.next;
+    //             fast = fast.next.next;
+    //         }
+    //         ListNode newHead = reverseLinkList(slow.next);
+    //         ListNode first = head;
+    //         ListNode second = newHead;
 
+    //         while (second != null) {
+    //             if (first.val != second.val) {
+    //                 return false;
+    //             }
+    //             second = second.next;
+    //             first = first.next;
+    //         }
+    //         return true;
+    //     }
+    // }
 class Solution {
- 
-    public ListNode reverseLinkList(ListNode head){
-        if (head == null || head.next == null){
-            return head ; 
-        }
-        ListNode newHead = reverseLinkList(head.next) ; 
-        ListNode front = head.next ; 
-        front.next = head ; 
-        head.next = null ; 
-        return newHead ; 
-    }
     public boolean isPalindrome(ListNode head) {
-        ListNode slow = head;
-        ListNode fast = head;
-        while (fast.next != null && fast.next.next != null) {
-            slow = slow.next;
-            fast = fast.next.next;
+        Stack<Integer> Stack = new Stack<>(); 
+        ListNode temp = head ; 
+        while (temp != null ){
+            Stack.push(temp.val); 
+            temp = temp.next ; 
         }
-        ListNode newHead = reverseLinkList(slow.next);
-        ListNode first = head;
-        ListNode second = newHead;
-
-        while (second != null) {
-            if (first.val != second.val) {
-                return false;
+        temp = head ; 
+        while (temp != null ){
+            if (temp.val != Stack.pop()){
+                return false ; 
             }
-            second = second.next;
-            first = first.next;
+            temp = temp.next ; 
         }
-        return true;
+        return true  ; 
     }
 }

@@ -1,44 +1,38 @@
+
 class Solution {
     public int divide(int dividend, int divisor) {
 
-        // Overflow case
-        if (dividend == Integer.MIN_VALUE && divisor == -1) {
+        boolean sign = true;
+
+        if ((dividend < 0) ^ (divisor < 0)) {
+            sign = false;
+        }
+
+        long n = Math.abs((long) dividend);
+        long d = Math.abs((long) divisor);
+
+        long quotient = 0;
+
+        while (n >= d) {
+
+            int cnt = 0;
+
+            while (n >= (d << (cnt + 1))) {
+                cnt++;
+            }
+
+            quotient += (1L << cnt);
+            n -= (d << cnt);
+        }
+
+        if (sign && quotient > Integer.MAX_VALUE) {
             return Integer.MAX_VALUE;
         }
 
-        // Convert to long to avoid overflow
-        long a = Math.abs((long) dividend);
-        long b = Math.abs((long) divisor);
-
-        int sign = 1;
-
-        // Check sign
-        if ((dividend < 0 && divisor > 0) ||
-            (dividend > 0 && divisor < 0)) {
-            sign = -1;
+        if (!sign && quotient > 2147483648L) {
+            return Integer.MIN_VALUE;
         }
 
-        long result = 0;
-
-        while (a >= b) {
-            long temp = b;
-            long multiple = 1;
-
-            // Double divisor using bit shifting
-            while (a >= (temp << 1)) {
-                temp = temp << 1;
-                multiple = multiple << 1;
-            }
-
-            a = a - temp;
-            result = result + multiple;
-        }
-
-        // Apply negative sign without multiplication
-        if (sign == -1) {
-            result = -result;
-        }
-
-        return (int) result;
+        return sign ? (int) quotient : (int) -quotient;
     }
 }

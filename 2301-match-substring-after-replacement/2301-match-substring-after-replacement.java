@@ -1,40 +1,23 @@
-
 class Solution {
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
-
-        boolean[][] map = new boolean[128][128];
-
-        // Store allowed replacements
+        boolean[][] allowed = new boolean[128][128];
         for (char[] mapping : mappings) {
-            map[mapping[0]][mapping[1]] = true;
+            allowed[mapping[0]][mapping[1]] = true;
         }
 
-        int n = s.length();
-        int m = sub.length();
-
-        // Check every possible window
-        for (int i = 0; i <= n - m; i++) {
-
-            boolean found = true;
-
-            for (int j = 0; j < m; j++) {
-
-                char original = sub.charAt(j);
-                char target = s.charAt(i + j);
-
-                if (original != target &&
-                    !map[original][target]) {
-
-                    found = false;
-                    break;
+        char[] text = s.toCharArray();
+        char[] pattern = sub.toCharArray();
+        window:
+        for (int start = 0; start + pattern.length <= text.length; start++) {
+            for (int i = 0; i < pattern.length; i++) {
+                char original = pattern[i];
+                char actual = text[start + i];
+                if (original != actual && !allowed[original][actual]) {
+                    continue window;
                 }
             }
-
-            if (found) {
-                return true;
-            }
+            return true;
         }
-
         return false;
     }
 }

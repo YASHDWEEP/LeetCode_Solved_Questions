@@ -8,41 +8,42 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-
 class Solution {
     public void reorderList(ListNode head) {
 
         if (head == null || head.next == null) {
             return;
         }
+        ListNode slow = head;
+        ListNode fast = head;
 
-        ArrayList<ListNode> list = new ArrayList<>();
+        while (fast.next != null && fast.next.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+        ListNode second = slow.next;
+        slow.next = null;
 
-        ListNode temp = head;
+        ListNode prev = null;
+        while (second != null) {
+            ListNode nextnode = second.next;
+            second.next = prev;
+            prev = second;
+            second = nextnode;
+        }
+        second = prev;
+        ListNode first = head;
 
-        // Store node references
-        while (temp != null) {
-            list.add(temp);
-            temp = temp.next;
+        while (second != null) {
+            ListNode temp1 = first.next;
+            ListNode temp2 = second.next;
+
+            first.next = second;
+            second.next = temp1;
+            first = temp1;
+            second = temp2;
+
         }
 
-        int left = 0;
-        int right = list.size() - 1;
-
-        while (left < right) {
-
-            list.get(left).next = list.get(right);
-            left++;
-
-            if (left == right) {
-                break;
-            }
-
-            list.get(right).next = list.get(left);
-            right--;
-        }
-
-        // Terminate the linked list
-        list.get(left).next = null;
     }
 }

@@ -1,16 +1,13 @@
 class Solution {
     public int findSpecialInteger(int[] arr) {
-        int[] freq = new int[1000005];
-        int len = arr.length;
-        int quarterly = (int)((0.25 * len) + 1.00);
-        for (int n : arr) {
-            freq[n]++;
-        }
-        for (int i = 0; i < len; i++) {
-            if (freq[arr[i]] >= quarterly) {
+        int n = arr.length;
+        int step = n / 4;
+        
+        for (int i = 0; i < n - step; i++) {
+            if (arr[i] == arr[i + step]) {
                 return arr[i];
             }
         }
-        return -1;
+        return arr[0]; 
     }
 }

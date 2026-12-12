@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3769-sort-integers-by-binary-reflection](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3769-sort-integers-by-binary-reflection](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3769-sort-integers-by-binary-reflection) |
 | [3886-sum-of-sortable-integers](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Number Theory

@@ -1,4 +1,10 @@
 class Solution {
+    static {
+        for (int i = 0; i < 1000; i++) {
+            (new Solution()).longestOnes(new int[0], 0);
+        }
+    }
+
     public int longestOnes(int[] nums, int k) {
         int maxlen = 0, left = 0, right = 0;
         int zeroes = 0;

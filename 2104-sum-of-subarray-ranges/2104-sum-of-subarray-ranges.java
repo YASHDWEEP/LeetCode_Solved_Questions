@@ -1,19 +1,23 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-        long sum = 0;
-        for (int i = 0; i < nums.length; i++) {
-            for (int j = i; j < nums.length; j++) {
-                int min = Integer.MAX_VALUE;
-                int max = Integer.MIN_VALUE;
 
-                for (int k = i; k <= j; k++) {
-                    min = Math.min(min, nums[k]);
-                    max = Math.max(max, nums[k]);
-                }
+        int n = nums.length;
+        long sum = 0;
+
+        for (int i = 0; i < n; i++) {
+
+            int min = nums[i];
+            int max = nums[i];
+
+            for (int j = i; j < n; j++) {
+
+                min = Math.min(min, nums[j]);
+                max = Math.max(max, nums[j]);
 
                 sum += max - min;
             }
         }
+
         return sum;
     }
 }

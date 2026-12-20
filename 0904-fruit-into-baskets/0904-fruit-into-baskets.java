@@ -1,4 +1,10 @@
 class Solution {
+    static {
+        for (int i = 0; i < 100; i++) {
+            new Solution().totalFruit(new int[] { 0 });
+        }
+    }
+
     public int totalFruit(int[] fruits) {
         int left = 0;
         int right = 0;

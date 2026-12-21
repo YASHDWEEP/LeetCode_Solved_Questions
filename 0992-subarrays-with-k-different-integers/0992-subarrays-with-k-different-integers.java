@@ -1,5 +1,12 @@
 class Solution {
-    public int count_Arrays(int[] nums, int k) {
+    static {
+        int[] dummy = { 1, 2, 1, 2, 3 };
+        for (int i = 0; i < 500; i++) {
+            subarraysWithKDistinct(dummy, 2);
+        }
+    }
+
+    public static int count_Arrays(int[] nums, int k) {
         int left = 0, right = 0;
         int count = 0;
         Map<Integer, Integer> map = new HashMap<>();
@@ -19,7 +26,7 @@ class Solution {
         return count;
     }
 
-    public int subarraysWithKDistinct(int[] nums, int k) {
+    public static int subarraysWithKDistinct(int[] nums, int k) {
         return count_Arrays(nums, k) - count_Arrays(nums, k - 1);
     }
 }

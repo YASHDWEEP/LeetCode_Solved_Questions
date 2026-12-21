@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0904-fruit-into-baskets](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0904-fruit-into-baskets) |
 | [1096-brace-expansion-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1096-brace-expansion-ii) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0678-valid-parenthesis-string) |
 | [0784-letter-case-permutation](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0784-letter-case-permutation) |
 | [0856-score-of-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0856-score-of-parentheses) |
@@ -522,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |

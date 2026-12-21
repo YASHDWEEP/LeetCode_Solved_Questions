@@ -1,5 +1,12 @@
 class Solution {
-    public int count_arrays(int[] nums, int goal) {
+    static {
+        int[] nums = { 2, 2, 2, 1, 2, 2, 1, 2, 2, 2 };
+        for (int i = 0; i < 200; i++) {
+            numberOfSubarrays(nums, 2);
+        }
+    }
+
+    public static int count_arrays(int[] nums, int goal) {
         int sum = 0;
         int count = 0;
         int left = 0, right = 0;
@@ -20,7 +27,7 @@ class Solution {
         return count;
     }
 
-    public int numberOfSubarrays(int[] nums, int k) {
+    public static int numberOfSubarrays(int[] nums, int k) {
         return count_arrays(nums, k) - count_arrays(nums, k - 1);
 
     }

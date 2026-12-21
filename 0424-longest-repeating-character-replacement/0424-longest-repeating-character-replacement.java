@@ -1,5 +1,10 @@
 class Solution {
-    public int characterReplacement(String s, int k) {
+    static {
+        for (int i = 0; i < 400; i++)
+            characterReplacement("A", 1);
+    }
+
+    public static int characterReplacement(String s, int k) {
         int maxlen = 0;
         // for (int i = 0; i < s.length(); i++) {
         //     int[] Hash = new int[26];

@@ -1,29 +1,38 @@
 class Solution {
     public int minDeletion(String s, int k) {
+
         int[] freq = new int[26];
 
+        // Step 1: Calculate frequency
         for (int i = 0; i < s.length(); i++) {
             freq[s.charAt(i) - 'a']++;
         }
 
-        Arrays.sort(freq);
+        // Step 2: Store non-zero frequencies
+        List<Integer> list = new ArrayList<>();
 
-        int distinct = 0;
-
-        for (int i = 0; i < 26; i++) {
-            if (freq[i] > 0) {
-                distinct++;
+        for (int i : freq) {
+            if (i > 0) {
+                list.add(i);
             }
         }
 
-        int del = Math.max(0, distinct - k);
-        int sum = 0;
-        int start = 26 - distinct;
-
-        for (int i = start; i < start + del; i++) {
-            sum += freq[i];
+        // Step 3: If distinct characters <= k
+        if (list.size() <= k) {
+            return 0;
         }
 
-        return sum ;
+        // Step 4: Sort frequencies
+        Collections.sort(list);
+
+        // Step 5: Remove smallest frequencies
+        int del = list.size() - k;
+        int ans = 0;
+
+        for (int i = 0; i < del; i++) {
+            ans += list.get(i);
+        }
+
+        return ans;
     }
 }

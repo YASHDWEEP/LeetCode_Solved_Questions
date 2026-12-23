@@ -1,38 +1,34 @@
-
 class MinStack {
-
-    Stack<List<Integer>> st;
-
-    public MinStack() {
-        st = new Stack<>();
+	private Node head;
+        
+    public void push(int x) {
+        if (head == null) 
+            head = new Node(x, x, null);
+        else 
+            head = new Node(x, Math.min(x, head.min), head);
     }
-
-    public void push(int value) {
-
-        if (st.isEmpty()) {
-            st.push(Arrays.asList(value, value));
-        } else {
-
-            int min = Math.min(value, getMin());
-
-            st.push(Arrays.asList(value, min));
-        }
-    }
-
+    
     public void pop() {
-
-        if (!st.isEmpty()) {
-            st.pop();
-        }
+        head = head.next;
     }
-
+    
     public int top() {
-
-        return st.peek().get(0);
+        return head.val;
     }
-
+    
     public int getMin() {
-
-        return st.peek().get(1);
+        return head.min;
+    }
+        
+    private class Node {
+        int val;
+        int min;
+        Node next;
+            
+        private Node(int val, int min, Node next) {
+            this.val = val;
+            this.min = min;
+            this.next = next;
+        }
     }
 }

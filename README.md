@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0057-insert-interval) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0070-climbing-stairs) |
@@ -508,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0141-linked-list-cycle) |
@@ -771,6 +774,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0234-palindrome-linked-list) |
@@ -830,6 +834,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0503-next-greater-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/2104-sum-of-subarray-ranges) |

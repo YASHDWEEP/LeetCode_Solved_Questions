@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0509-fibonacci-number) |
 | [0650-2-keys-keyboard](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0650-2-keys-keyboard) |
+| [0672-bulb-switcher-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1254-number-of-closed-islands) |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0733-flood-fill) |
 | [1096-brace-expansion-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -585,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0672-bulb-switcher-ii) |
 | [0784-letter-case-permutation](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0784-letter-case-permutation) |
 | [2206-divide-array-into-equal-pairs](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/2220-minimum-bit-flips-to-convert-number) |

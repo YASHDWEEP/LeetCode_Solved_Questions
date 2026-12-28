@@ -1,48 +1,39 @@
 class Solution {
     public int minLights(int[] lights) {
-
         int n = lights.length;
-        int[] diff = new int[n];
+        
+        int[] diff = new int[n + 1];
 
-        // Step 1: Mark illumination ranges
         for (int i = 0; i < n; i++) {
+            if (lights[i] > 0) {
+                int left = Math.max(0, i - lights[i]);
+                int right = Math.min(n - 1, i + lights[i]);
+                diff[left]++;
+                diff[right + 1]--;
+            }
+        }
 
-            int v = lights[i];
+        int activeBulbs = 0;
+        int additionalBulbs = 0;
+        int i = 0;
 
-            if (v > 0) {
+        while (i < n) {
+            activeBulbs += diff[i];
 
-                int l = Math.max(0, i - v);
-                int r = Math.min(n - 1, i + v);
-
-                diff[l]++;
-
-                if (r + 1 < n) {
-                    diff[r + 1]--;
+            if (activeBulbs == 0) {
+                additionalBulbs++;
+        if (i + 1 < n) {
+                    activeBulbs += diff[i + 1];
                 }
-            }
-        }
-
-        // Step 2: Prefix sum and count dark segments
-        int sum = 0;
-        int cnt = 0;
-        int ans = 0;
-
-        for (int i = 0; i < n; i++) {
-
-            sum += diff[i];
-
-            if (sum == 0) {
-                cnt++;
+                if (i + 2 < n) {
+                    activeBulbs += diff[i + 2];
+                }
+                i += 3;
             } else {
-
-                ans += (cnt + 2) / 3;
-                cnt = 0;
+                i++;
             }
         }
 
-        // Handle remaining dark segment
-        ans += (cnt + 2) / 3;
-
-        return ans;
+        return additionalBulbs;
     }
 }

@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0057-insert-interval) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0135-candy) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0213-house-robber-ii) |
@@ -702,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0085-maximal-rectangle) |
 | [0733-flood-fill](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1254-number-of-closed-islands) |
@@ -799,6 +802,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0234-palindrome-linked-list) |
@@ -862,6 +866,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0907-sum-of-subarray-minimums) |

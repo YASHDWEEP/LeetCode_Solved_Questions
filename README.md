@@ -406,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
+| [0402-remove-k-digits](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0678-valid-parenthesis-string) |
 | [0784-letter-case-permutation](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0784-letter-case-permutation) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0455-assign-cookies) |
@@ -806,6 +808,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0678-valid-parenthesis-string) |
@@ -867,6 +870,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0907-sum-of-subarray-minimums) |

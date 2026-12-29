@@ -1,52 +1,46 @@
 class Solution {
+
     public int maxProfit(int n, int[][] edges, int[] score) {
 
-        int size = 1 << n;
-
-        int[] need = new int[n];
-
+        List<Integer>[] lists = new ArrayList[n];
+        int[][] arr = new int[n][2];
+        
+        for (int i = 0; i < n; i++) {
+            lists[i] = new ArrayList<>();
+            arr[i][0] = score[i];
+            arr[i][1] = i;
+        }
+        Arrays.sort(arr, (a, b) -> a[0] - b[0]);
+        int[] prvs = new int[n];
         for (int[] edge : edges) {
-            int u = edge[0];
-            int v = edge[1];
-
-            need[v] |= (1 << u);
+            lists[edge[0]].add(edge[1]);
+            prvs[edge[1]] += 1 << edge[0];
         }
+        return dfs(lists, arr, prvs, 0, 0);
+    }
 
-        int[] dp = new int[size];
+    HashMap<Integer, Integer> HM = new HashMap<>();
+    int res = 0;
 
-        Arrays.fill(dp, -1);
-
-        dp[0] = 0;
-
-        for (int mask = 0; mask < size; mask++) {
-
-            if (dp[mask] == -1) {
+    public int dfs(List<Integer>[] lists, int[][] arr, int[] prvs, int h, int i) {
+        if (i == lists.length)
+            return 0;
+        if (HM.containsKey(h))
+            return HM.get(h);
+        boolean hasMin = false;
+        int res = 0;
+        for (int j = 0; j < arr.length; j++) {
+            if ((h & (1 << arr[j][1])) != 0)
                 continue;
-            }
-
-            int pos = Integer.bitCount(mask) + 1;
-
-            for (int i = 0; i < n; i++) {
-
-            
-                if ((mask & (1 << i)) != 0) {
-                    continue;
-                }
-
-                if ((mask & need[i]) == need[i]) {
-
-                    int newMask = mask | (1 << i);
-
-                    int profit = dp[mask] + score[i] * pos;
-
-                    dp[newMask] = Math.max(
-                        dp[newMask],
-                        profit
-                    );
-                }
+            if ((h | prvs[arr[j][1]]) == h) {
+                res = Math.max(dfs(lists, arr, prvs, h + (1 << arr[j][1]), i + 1) + arr[j][0] * (i + 1), res);
+                if (!hasMin)
+                    break;
+            } else {
+                hasMin = true;
             }
         }
-
-        return dp[size - 1];
+        HM.put(h, res);
+        return res;
     }
 }

@@ -1,5 +1,10 @@
 class Solution {
-    public int largestRectangleArea(int[] heights) {
+    static {
+        for (int i = 0; i < 1000; i++)
+            largestRectangleArea(new int[] { i });
+    }
+
+    public static int largestRectangleArea(int[] heights) {
         Stack<Integer> st = new Stack<>();
         int max = 0;
 

@@ -1,37 +1,19 @@
+import java.util.Arrays;
+
+
 class Solution {
     public int[] asteroidCollision(int[] asteroids) {
-
-        List<Integer> list = new ArrayList<>();
-
-        for (int asteroid : asteroids) {
-
+        int[] stack = new int[asteroids.length];
+        int size = 0;
+        for (int a : asteroids) {
             boolean alive = true;
-
-            while (alive && asteroid < 0 &&
-                   !list.isEmpty() &&
-                   list.get(list.size() - 1) > 0) {
-
-                int top = list.get(list.size() - 1);
-
-                if (top < Math.abs(asteroid)) {
-                    list.remove(list.size() - 1);
-                }
-                else if (top == Math.abs(asteroid)) {
-                    list.remove(list.size() - 1);
-                    alive = false;
-                }
-                else {
-                    alive = false;
-                }
+            while (alive && a < 0 && size > 0 && stack[size - 1] > 0) {
+                int top = stack[size - 1];
+                if (top <= -a) size--;
+                if (top >= -a) alive = false;
             }
-
-            if (alive) {
-                list.add(asteroid);
-            }
+            if (alive) stack[size++] = a;
         }
-
-        return list.stream()
-                   .mapToInt(Integer::intValue)
-                   .toArray();
+        return Arrays.copyOf(stack, size);
     }
 }

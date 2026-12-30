@@ -1,25 +1,43 @@
 class StockSpanner {
-    ArrayList<Integer> list;
-    
+    Stack<List<Integer>> st;
+    int index;
 
     public StockSpanner() {
-        list = new ArrayList<>();
+        st = new Stack<>();
+        index = -1;
     }
 
     public int next(int price) {
-
-        list.add(price);
-        int count = 1;
-        int k = list.size() - 1;
-     
-        while (k > 0 && list.get(k - 1) <= price) {
-            k--;
-            count++;
+        index++;
+        while (!st.isEmpty() && st.peek().get(0) <= price) {
+            st.pop();
         }
-        return count;
+        int ans = st.isEmpty() ? index + 1 : index - st.peek().get(1);
+        st.push(Arrays.asList(price, index));
+        return ans;
     }
 }
 
+// class StockSpanner {
+//     ArrayList<Integer> list;
+
+//     public StockSpanner() {
+//         list = new ArrayList<>();
+//     }
+
+//     public int next(int price) {
+
+//         list.add(price);
+//         int count = 1;
+//         int k = list.size() - 1;
+
+//         while (k > 0 && list.get(k - 1) <= price) {
+//             k--;
+//             count++;
+//         }
+//         return count;
+//     }
+// }
 /**
  * Your StockSpanner object will be instantiated and called as such:
  * StockSpanner obj = new StockSpanner();

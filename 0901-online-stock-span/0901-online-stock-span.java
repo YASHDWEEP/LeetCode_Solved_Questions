@@ -1,23 +1,41 @@
+// class StockSpanner {
+//     Stack<List<Integer>> st;
+//     int index;
+
+//     public StockSpanner() {
+//         st = new Stack<>();
+//         index = -1;
+//     }
+
+//     public int next(int price) {
+//         index++;
+//         while (!st.isEmpty() && st.peek().get(0) <= price) {
+//             st.pop();
+//         }
+//         int ans = st.isEmpty() ? index + 1 : index - st.peek().get(1);
+//         st.push(Arrays.asList(price, index));
+//         return ans;
+//     }
+// }
+
 class StockSpanner {
-    Stack<List<Integer>> st;
-    int index;
+    private final int[] prices = new int[10001];
+    private final int[] spans = new int[10001];
+    private int idx = -1;
 
     public StockSpanner() {
-        st = new Stack<>();
-        index = -1;
     }
 
     public int next(int price) {
-        index++;
-        while (!st.isEmpty() && st.peek().get(0) <= price) {
-            st.pop();
+        int span = 1;
+        while (idx >= 0 && prices[idx] <= price) {
+            span += spans[idx--];
         }
-        int ans = st.isEmpty() ? index + 1 : index - st.peek().get(1);
-        st.push(Arrays.asList(price, index));
-        return ans;
+        prices[++idx] = price;
+        spans[idx] = span;
+        return span;
     }
 }
-
 // class StockSpanner {
 //     ArrayList<Integer> list;
 

@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0213-house-robber-ii) |
+| [0239-sliding-window-maximum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0283-move-zeroes) |
@@ -568,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0239-sliding-window-maximum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0930-binary-subarrays-with-sum) |
@@ -750,6 +752,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Divide and Conquer
@@ -763,6 +766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0239-sliding-window-maximum) |
 | [0264-ugly-number-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0347-top-k-frequent-elements) |
 | [1882-process-tasks-using-servers](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1882-process-tasks-using-servers) |
@@ -881,6 +885,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0239-sliding-window-maximum) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Rolling Hash
 |  |
@@ -967,6 +972,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0239-sliding-window-maximum) |
 ## Data Stream
 |  |
 | ------- |

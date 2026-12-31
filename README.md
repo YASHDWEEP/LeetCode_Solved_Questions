@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0460-lfu-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0496-next-greater-element-i) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0904-fruit-into-baskets](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0904-fruit-into-baskets) |
@@ -910,6 +911,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0155-min-stack) |
+| [0460-lfu-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0460-lfu-cache) |
 | [0901-online-stock-span](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0901-online-stock-span) |
 | [1357-apply-discount-every-n-orders](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
@@ -929,6 +931,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0328-odd-even-linked-list) |
+| [0460-lfu-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0460-lfu-cache) |
 | [0876-middle-of-the-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Eulerian Circuit
@@ -985,4 +988,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->

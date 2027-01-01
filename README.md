@@ -655,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0704-binary-search) |
@@ -989,4 +990,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0460-lfu-cache) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/YASHDWEEP/LeetCode_Solved_Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
